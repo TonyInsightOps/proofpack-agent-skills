@@ -171,6 +171,14 @@ left blank with an explanation in the input register. `proof_ready: true`
 means the register passed structural checks, not that all fields were readable
 or independently verified against the PDF.
 
+For handoff, review the [synthetic extraction register](skills/pdf-table-proof/assets/synthetic_extraction.csv)
+next to the manifest. Find `R002` → `customer_reference` on page 2 and carry
+that exception into the delivery notes: **unreadable; blank on purpose**. The
+manifest contains the status counts, not the row-level exception notes, so
+keep the register with the manifest. If the missing value matters to the
+client, request a clearer copy of that page through the agreed private channel
+before marking the field as verified.
+
 ### Review the sample evidence changes
 
 Open `demo-output/evidence-delta.json` after running the comparison above. The
